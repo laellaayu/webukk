@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portofolio | TKJ Specialist</title>
+    <style>
+        /* Reset & Base */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #0a192f; 
+            color: #e6f1ff;
+            line-height: 1.6;
+            scroll-behavior: smooth;
+        }
+
+        /* Navbar */
+        .navbar {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            background: rgba(10, 25, 47, 0.85);
+            backdrop-filter: blur(10px);
+            padding: 20px 0;
+            z-index: 1000;
+            border-bottom: 2px solid #ffcc00;
+        }
+
+        .navbar ul {
+            list-style: none;
+            display: flex;
+            justify-content: center;
+            gap: 40px;
+        }
+
+        .navbar ul li a {
+            text-decoration: none;
+            color: #ffcc00;
+            font-weight: bold;
+            font-size: 16px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            transition: 0.3s;
+        }
+
+        .navbar ul li a:hover {
+            color: white;
+            text-shadow: 0 0 10px #ffcc00;
+        }
+
+        /* Cover Page */
+        .cover-page {
+            height: 100vh;
+            background: radial-gradient(circle at center, #112240 0%, #0a192f 100%);
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 20px;
+        }
+
+        .cover-page h1 {
+            font-size: 4em;
+            color: #ffcc00;
+            margin-bottom: 10px;
+        }
+
+        .button {
+            background-color: transparent;
+            border: 2px solid #ffcc00;
+            padding: 15px 35px;
+            font-size: 1.1em;
+            color: #ffcc00;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: all 0.3s;
+            font-weight: bold;
+            text-decoration: none;
+        }
+
+        .button:hover {
+            background-color: #ffcc00;
+            color: #0a192f;
+            box-shadow: 0 0 20px rgba(255, 204, 0, 0.4);
+        }
+
+        /* Section Styling */
+        section {
+            padding: 100px 10%;
+            min-height: 100vh;
+        }
+
+        h2.section-title {
+            text-align: center;
+            font-size: 2.5em;
+            color: #ffcc00;
+            margin-bottom: 50px;
+            position: relative;
+        }
+
+        h2.section-title::after {
+            content: '';
+            display: block;
+            width: 80px;
+            height: 4px;
+            background: #ffcc00;
+            margin: 10px auto;
+        }
+
+        /* Home Content */
+        .home-content {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 50px;
+            flex-wrap: wrap;
+        }
+
+        .home-image {
+            width: 280px;
+            height: 280px;
+            border-radius: 20px;
+            border: 3px solid #ffcc00;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+            /* SETTING AGAR KEPALA TIDAK TERPOTONG */
+            object-fit: cover;
+            object-position: center 15%; 
+        }
+
+        .home-box {
+            flex: 1;
+            min-width: 300px;
+            background: #112240;
+            padding: 40px;
+            border-radius: 15px;
+            border-left: 5px solid #ffcc00;
+        }
+
+        /* Grid Cards */
+        .grid-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+        }
+
+        .card {
+            background: #112240;
+            padding: 30px;
+            border-radius: 12px;
+            transition: 0.3s;
+            border: 1px solid rgba(255, 204, 0, 0.1);
+        }
+
+        .card:hover {
+            transform: translateY(-10px);
+            border-color: #ffcc00;
+        }
+
+        .card ul { list-style: none; }
+        .card ul li {
+            margin-bottom: 8px;
+            padding-left: 20px;
+            position: relative;
+        }
+        .card ul li::before {
+            content: '⚡';
+            position: absolute;
+            left: 0;
+            color: #ffcc00;
+        }
+
+        /* Certification Link */
+        .cert-list a {
+            color: #e6f1ff;
+            text-decoration: none;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 12px;
+            background: rgba(255, 255, 255, 0.05);
+            margin-bottom: 10px;
+            border-radius: 5px;
+            transition: 0.3s;
+        }
+
+        .cert-list a:hover {
+            background: rgba(255, 204, 0, 0.1);
+            color: #ffcc00;
+        }
+
+        .view-badge {
+            font-size: 0.7em;
+            background: #ffcc00;
+            color: #0a192f;
+            padding: 2px 8px;
+            border-radius: 4px;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar">
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#education">Education</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#sertifikat">Certification</a></li>
+        </ul>
+    </nav>
+
+    <section class="cover-page">
+        <h1>Creative TKJ Portfolio</h1>
+        <p>Computer and Network Engineering Student at SMKN 1 Nglegok</p>
+        <a href="#home" class="button">Lihat Profil Saya</a>
+    </section>
+
+    <section id="home">
+        <h2 class="section-title">About Me</h2>
+        <div class="home-content">
+            <img src="WhatsApp Image 2026-01-26 at 02.22.46.jpeg" alt="Foto Profil" class="home-image">
+            <div class="home-box">
+                <h3>Halo!</h3>
+                <p>Saya adalah siswa di SMKN 1 Nglegok, jurusan Teknik Komputer dan Jaringan. Saya memiliki ketertarikan besar dalam dunia infrastruktur IT, manajemen server, dan instalasi jaringan WiFi. Saya senang memecahkan masalah teknis dan membangun sistem jaringan yang stabil.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="education">
+        <h2 class="section-title">Education</h2>
+        <div class="grid-container">
+            <div class="card">
+                <h3>SDN Modangan 05</h3>
+                <p>2014 - 2020</p>
+                <p>Pendidikan Dasar</p>
+            </div>
+            <div class="card">
+                <h3>SMPN 02 Nglegok</h3>
+                <p>2020 - 2023</p>
+                <p>Pendidikan Menengah Pertama</p>
+            </div>
+            <div class="card">
+                <h3>SMKN 01 Nglegok</h3>
+                <p>2023 - Sekarang</p>
+                <p>Teknik Komputer dan Jaringan</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills">
+        <h2 class="section-title">Technical Skills</h2>
+        <div class="grid-container">
+            <div class="card">
+                <h3>Sysadmin (Debian)</h3>
+                <ul>
+                    <li>DNS & DHCP Server</li>
+                    <li>FTP & NTP Server</li>
+                    <li>Samba & Web Server</li>
+                    <li>Mail Server</li>
+                </ul>
+            </div>
+            <div class="card">
+                <h3>Networking</h3>
+                <ul>
+                    <li>Konfigurasi WiFi & AP</li>
+                    <li>Crimping & Splicing FO</li>
+                    <li>Routing Static & OSPF</li>
+                    <li>Tunneling (PPPoE/L2TP)</li>
+                </ul>
+            </div>
+            <div class="card">
+                <h3>Pemrograman WEB</h3>
+                <ul>
+                    <li>HTML Dasar</li>
+                    <li>CSS Styling</li>
+                    <li>JavaScript</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section id="sertifikat">
+        <h2 class="section-title">Certifications</h2>
+        <div class="cert-list">
+            <div class="card" style="max-width: 800px; margin: auto;">
+                <a href="Linux Fundamental.jpeg" target="_blank">
+                    <span>📜 Linux Fundamental</span>
+                    <span class="view-badge">KLIK UNTUK LIHAT</span>
+                </a>
+                <a href="Network Fundamental.jpeg" target="_blank">
+                    <span>📜 Network Fundamental</span>
+                    <span class="view-badge">KLIK UNTUK LIHAT</span>
+                </a>
+                <a href="Virtual machine.jpeg" target="_blank">
+                    <span>📜 Virtual Machine Fundamental</span>
+                    <span class="view-badge">KLIK UNTUK LIHAT</span>
+                </a>
+                <a href="python.jpeg" target="_blank">
+                    <span>📜 Python Fundamental</span>
+                    <span class="view-badge">KLIK UNTUK LIHAT</span>
+                </a>
+                <a href="PKL.jpeg" target="_blank">
+                    <span>📜 Sertifikat Praktek Kerja Lapangan</span>
+                    <span class="view-badge">KLIK UNTUK LIHAT</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+</body>
+</html>
